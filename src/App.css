@@ -1,0 +1,345 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html, body {
+  overflow-x: hidden;
+  height: 100%;
+}
+
+
+.navbar-bg-image {
+  background-image: url('./assets/backgroundImage.webp');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 83vh;
+}
+
+.navbar-custom {
+  width: 79% !important;
+  margin: auto;
+}
+
+.navPosition {
+  background-color: black;
+  width: 79% !important;
+  padding: 10px 30px;
+  margin: auto !important;
+  position: fixed;
+  top: 0;
+  z-index: 9999;
+}
+
+.nav-link-custom {
+  color: white !important;
+  font-size: 18px;
+  font-weight: 500;
+  margin-left: 15px;
+  transition: color 0.2s ease;
+}
+
+.nav-link-custom:hover {
+  color: #f1c40f !important;
+}
+
+.logo-img {
+  max-width: 70px;
+  height: auto;
+}
+
+.icon-img {
+  height: 30px;
+  width: auto;
+  object-fit: contain;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.icon-img:hover {
+  transform: scale(1.1);
+}
+
+.parentBuild {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 60px 0;
+  position: relative;
+}
+
+img.builderBase {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+.build-base-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+  padding: 20px;
+}
+
+.build-base-content h1 {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.build-base-content p {
+  font-size: 1rem;
+  line-height: 1.6;
+  text-align: justify;
+}
+
+.downloadGame {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.downloadGame img {
+  width: 150px;
+  max-width: 100%;
+  transition: transform 0.2s ease;
+}
+
+.downloadGame img:hover {
+  transform: scale(1.05);
+}
+
+  .navbar-toggler {
+    border: none !important;
+    background-color: black;
+    padding: 6px 10px;
+  }
+
+  .navbar-toggler-icon {
+    filter: invert(100%) brightness(200%);
+  }
+
+  .navbar-toggler:focus,
+  .navbar-toggler:active {
+    outline: none !important;
+    box-shadow: 0 0 0 2px white !important; 
+    border-color: white !important;
+    background-color: black !important;
+  }
+
+
+  .clashNews-parent{
+    display: flex;
+    justify-content: space-around;
+  }
+
+    .clashNews img{
+      width: 100%;
+    }
+    .clashNews{
+      text-align: center;
+      padding-top: 20px;
+
+    }
+    .clashNews h5{
+      color: #FB4A9D;
+      margin-top: 25px;
+    }
+    .clashNews-parent button{
+      background-color: #2D85F3;
+      text-transform: uppercase;
+      font-weight: 600;
+      border: none;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background-color 0.2s ease;
+    }
+
+
+.socialMedia {
+  background-image: url('./assets/barbarian night.webp');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 85vh;
+  display: flex;
+  align-items: center;
+  color: #fff;
+  overflow: hidden;
+  
+}
+
+.content-section {
+  padding: 80px 60px;
+}
+
+.content-section h1 {
+  font-weight: 700;
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.content-section .description {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+.social-icons img {
+  width: 32px;
+  margin-right: 10px;
+  transition: transform 0.3s;
+  cursor: pointer;
+}
+
+.social-icons img:hover {
+  transform: scale(1.1);
+}
+
+.image-section {
+  position: relative;
+  left: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  /* overflow: hidden; */
+}
+
+.phone-image {
+  width: 110%;
+  height: auto;
+  object-fit: contain;
+  margin-right: -10%;
+}
+
+
+/* Responsive */
+@media (max-width: 1200px) {
+  .navbar-custom,
+  .navPosition {
+    width: 90% !important;
+  }
+
+  .logo-img {
+    max-width: 60px;
+  }
+
+  .icon-img {
+    height: 28px;
+  }
+
+  .build-base-content h1 {
+    font-size: 1.8rem;
+  }
+}
+
+
+@media (max-width: 992px) {
+  .navbar-custom,
+  .navPosition {
+    width: 100% !important;
+  }
+
+  .navbar-bg-image {
+    min-height: 50vh;
+  }
+
+  .parentBuild {
+    width: 100% !important;
+    flex-direction: column;
+    padding: 40px 10px;
+    bottom: 0;
+  }
+
+  img.builderBase {
+    width: 620px;
+    height: 320px;
+    margin: 20px auto;
+  }
+  .build-base-content {
+    /* text-align: center; */
+    /* align-items: center; */
+    /* padding: 20px 15px; */
+    gap: 20px;
+    width: 100% !important;
+}
+  .build-base-content h1 {
+    font-size: 1.6rem;
+  }
+
+  .build-base-content p {
+    font-size: 0.95rem;
+  }
+
+  .downloadGame img {
+    width: 130px;
+  }
+}
+
+@media (max-width: 768px) {
+  .socialMedia {
+    flex-direction: column;
+    text-align: center;
+    padding: 40px 20px;
+  }
+
+  .content-section {
+    padding: 40px 20px;
+  }
+
+  .phone-image {
+    width: 100%;
+    margin: 20px 0 0 0;
+  }
+}
+
+@media (max-width: 576px) {
+  .navbar-bg-image {
+    min-height: 45vh;
+  }
+
+  .logo-img {
+    max-width: 55px;
+  }
+
+  .icon-img {
+    height: 24px;
+  }
+
+  .parentBuild {
+    flex-direction: column;
+    padding: 30px 10px;
+  }
+
+  img.builderBase {
+    width: 100%;
+    height: auto;
+  }
+
+  .build-base-content {
+    padding: 15px;
+    text-align: center;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .build-base-content h1 {
+    font-size: 1.4rem;
+  }
+
+  .build-base-content p {
+    font-size: 0.9rem;
+  }
+
+  .downloadGame img {
+    width: 110px;
+  }
+}

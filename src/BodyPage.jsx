@@ -42,8 +42,8 @@ const BodyPage = ()=>{
       </div>
     </div>
 
- <div className="row g-0 p-5 socialMedia">
-  <div className="col-sm-12 col-md-6 col-lg-6 content-section">
+  <div className="row g-0 p-5 socialMedia">
+      <div className="col-sm-12 col-md-6 col-lg-6 content-section">
     <h1>SEE THE LATEST</h1>
     <p className="description">
       To stay on top of your game, keep an eye on the in-game News section. Follow us on social media for
@@ -58,17 +58,35 @@ const BodyPage = ()=>{
       <img src="https://supercell.com/images/e1adc66c0d13d05e51abe148363ee874/some_twitter.c380be0d.webp" alt="twitter" />
       <img src="https://supercell.com/images/b3c10f63b76833f2e0972ddda464e89b/some-discord.webp" alt="discord" />
     </div>
-  </div>
+      </div>
 
-  <div className="col-sm-12 col-md-6 col-lg-6 image-section">
-    <img
+     <div className="col-sm-12 col-md-6 col-lg-6 image-section">
+      <img
       src="/src/assets/clan war league.webp"
       alt="Clan War League"
       className="img-fluid phone-image"
+        />
+      </div>
+    </div>
+
+<div className='row youtube'>
+  <div className='col-12 col-md-6 col-lg-6 text-center'>
+    <img
+      src="https://supercell.com/images/ac260dd62745b1907ee9af90aa715c5f/maxresdefault__17_.webp"
+      alt="Clash of Clans video thumbnail"
+      className="img-fluid"
     />
+    <img className='playVideo' src="https://supercell.com/_next/static/media/playvideo.833b964f.webp" alt="" />
+  </div>
+  <div className='col-12 col-md-6 col-lg-6 text-center'>
+    <img
+      src="https://supercell.com/images/67ef84ede1652fff54ae1972147eae78/games_clashofclans_video_goblinwizard_thumbnail.5d105814.webp"
+      alt="Goblin Wizard video thumbnail"
+      className="img-fluid"
+    />
+    <img className='playVideo' src="https://supercell.com/_next/static/media/playvideo.833b964f.webp" alt="" />
   </div>
 </div>
-
 
     </>
   )

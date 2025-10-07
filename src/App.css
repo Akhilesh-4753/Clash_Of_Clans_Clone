@@ -220,6 +220,12 @@ img.builderBase {
   margin-right: -10%;
 }
 
+.playVideo {
+    height: 200px;
+    position: relative;
+    bottom: 285px;
+    width: 200px;
+}
 
 /* Responsive */
 @media (max-width: 1200px) {
